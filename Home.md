@@ -1,1 +1,1 @@
-![Example of stock analysis](https://screenshots.firefox.com/TFSc9QXASaF09TLk/null)
+![Example of stock analysis](https://imgur.com/qfu9HAS)
